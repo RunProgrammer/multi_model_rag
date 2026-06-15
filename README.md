@@ -18,6 +18,7 @@ Learning assignment for an end-to-end multimodal RAG app using Streamlit and Gem
 ## Run
 
 ```powershell
+python -m venv venv
 .\venv\Scripts\activate
 set GOOGLE_API_KEY=your_gemini_api_key
 streamlit run app.py
