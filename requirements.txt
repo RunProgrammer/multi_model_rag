@@ -1,0 +1,20 @@
+streamlit>=1.35.0
+google-genai>=0.8.0
+chromadb>=0.5.0
+PyMuPDF>=1.24.0
+Pillow>=10.0.0
+pytesseract>=0.3.13
+SpeechRecognition>=3.10.0    # fallback if faster-whisper unavailable
+pydub>=0.25.1
+av>=17.0.0
+python-dotenv>=1.0.0
+faster-whisper>=1.0.0        # preferred for audio/video; needs: pip install faster-whisper
+
+# streamlit
+# chromadb
+# google-genai
+# pymupdf
+# pillow
+# pytesseract
+# faster-whisper
+# av

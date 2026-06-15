@@ -1,0 +1,51 @@
+.env
+# Environment files
+.env
+.venv
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Streamlit cache
+.streamlit/
+
+# Project cache / generated files
+.rag_cache/
+*.sqlite3
+*.db
+*.wal
+*.shm
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Whisper models cache (optional)
+.cache/
+
+# Uploads (if you don’t want user files in git)
+uploads/
